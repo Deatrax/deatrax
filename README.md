@@ -1,15 +1,39 @@
-<h1 align="center">Hi 👋, I'm Deatrax</h1>
-<h3 align="center">Native & Web application, Game, AI-ML and Cybersecurity Enthusiast</h3>
+<div align="center">
+  <img src="assets/banner/hero.svg" alt="Hi, I'm Sadman Shaharier. aka Deatrax. Native and Web Apps, AI/ML, Game, Cybersecurity." width="100%" />
+</div>
 
-- 🔭 I’m interested in **New Ideas involving AI, Native apps on different platforms, Web tech & Cybersecurity**
-- 🌱 I’m currently learning **Cybersecurity, System Development & applied AI/ML**
-- 🤝 I’m looking to collaborate on **Web & AI Projects** as well as new **innovative ideas** like new **platforms and native software**
-- 👨‍💻 My best work is [below](#featured-projects), and everything else is [HERE](https://github.com/Deatrax?tab=repositories)
-- 📫 Reach me at **sadmanshaharierm@gmail.com**
-- 📝 My blogs: [Hashnode](https://deatrax.hashnode.dev)
+<div align="center">
+  <a href="https://github.com/Deatrax">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Native+%26+Web+Application+Builder+%F0%9F%9B%A0%EF%B8%8F;AI%2FML+%26+Applied+AI+Enthusiast+%F0%9F%A4%96;Game+Dev+%26+Cybersecurity+Explorer+%F0%9F%8E%AE;Striving+to+create+the+next+best+thing+%F0%9F%9A%80" alt="Animated developer tagline" />
+  </a>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=deatrax&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Deatrax" /> </p>
+<p align="center">
+  Exploring the crossroads of <b>AI/ML</b>, <b>native &amp; web applications</b>, <b>games</b> and <b>cybersecurity</b>.
+</p>
 
+<p align="center">
+  <a href="https://github.com/Deatrax?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio" />
+  </a>
+  <a href="https://deatrax.hashnode.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode blog" />
+  </a>
+  <a href="mailto:sadmanshaharierm@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=deatrax&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
+
+<br />
+
+<a id="about-me"></a>
+<p align="center">
+  <img src="assets/panels/about.svg" alt="About Me. Interested in new ideas involving AI, native apps on different platforms, web tech and cybersecurity. Currently learning Cybersecurity, System Development and applied AI/ML. Looking to collaborate on Web and AI projects, and on innovative ideas like new platforms and native software. My best work is in Featured Projects below. Blog on Hashnode at deatrax.hashnode.dev. Reach me at sadmanshaharierm@gmail.com." width="100%" />
+</p>
+
+<a id="featured-projects"></a>
 ## Featured Projects
 
 <table>
