@@ -1,64 +1,51 @@
-<h1 align="center">Hi 👋, I'm Deatrax</h1>
-<h3 align="center">Native & Web application, Game, AI-ML and Cybersecurity Enthusiast</h3>
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/hero-light.svg" /><img src="assets/themes/adaptive/hero-dark.svg" alt="Hi, I'm Sadman Shaharier. aka Deatrax  ·  CSE @ IUT  ·  Dhaka, Bangladesh." width="100%" /></picture>
+</div>
 
-- 🔭 I’m interested in **New Ideas involving AI, Native apps on different platforms, Web tech & Cybersecurity**
-- 🌱 I’m currently learning **Cybersecurity, System Development & applied AI/ML**
-- 🤝 I’m looking to collaborate on **Web & AI Projects** as well as new **innovative ideas** like new **platforms and native software**
-- 👨‍💻 My best work is [below](#featured-projects), and everything else is [HERE](https://github.com/Deatrax?tab=repositories)
-- 📫 Reach me at **sadmanshaharierm@gmail.com**
-- 📝 My blogs: [Hashnode](https://deatrax.hashnode.dev)
+<div align="center">
+  <a href="https://github.com/Deatrax">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=680&lines=Native+%26+Web+Application+Builder+%F0%9F%9B%A0%EF%B8%8F;AI%2FML+%26+Applied+AI+Enthusiast+%F0%9F%A4%96;Game+Dev+%26+Cybersecurity+Explorer+%F0%9F%8E%AE;Striving+to+create+the+next+best+thing+%F0%9F%9A%80" alt="Animated developer tagline" />
+  </a>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=deatrax&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="Deatrax" /> </p>
+<p align="center">
+  <a href="https://github.com/Deatrax?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio" />
+  </a>
+  <a href="https://deatrax.hashnode.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode blog" />
+  </a>
+  <a href="mailto:sadmanshaharierm@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=deatrax&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
 
+<a id="about-me"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/about-light.svg" /><img src="assets/themes/adaptive/about-dark.svg" alt="About Me" width="100%" /></picture>
+</p>
+
+<a id="featured-projects"></a>
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tashobi02/Gale-Surface-Ops">🚀 Gale Surface Ops</a></h3>
-      <sub><b>Product lead</b> · NASA Space Apps 2026 · <a href="https://gale-surface-ops.vercel.app/#/replay">live replay</a></sub>
-      <p>Offline Mars habitat ops system: plan a suit-safe EVA on real terrain and replay the 2024 solar storm.</p>
-      <sub><code>TypeScript</code> <code>React</code> <code>Python</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tashobi02/Fera-AI">🧸 Fera AI</a></h3>
-      <sub><b>Team lead</b> · Hack for Humanity 2026</sub>
-      <p>Bangla-first tool for coordinating missing-child cases. AI ranks matches, a human always decides.</p>
-      <sub><code>Next.js</code> <code>PostgreSQL</code> <code>pgvector</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Deatrax/ProjectOdyssey">🧭 ProjectOdyssey</a></h3>
-      <sub><b>Project lead</b> · Web · AI</sub>
-      <p>Travel companion with weekly Gemini itineraries, social trip planning and gamified check-ins.</p>
-      <sub><code>Next.js</code> <code>Express</code> <code>Gemini</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Deatrax/HoneyMesh">🍯 HoneyMesh</a></h3>
-      <sub><b>Project lead</b> · Cybersecurity · Distributed systems</sub>
-      <p>Honeypot platform: decoys catch attackers, a rule engine scores threats, analysts get live alerts.</p>
-      <sub><code>Spring Boot</code> <code>RabbitMQ</code> <code>React</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Deatrax/ThyroAI">🧬 ThyroAI</a></h3>
-      <sub><b>Project lead</b> · AI / ML research</sub>
-      <p>How much of a thyroid classifier's accuracy is real biochemistry? Macro-F1 falls from ≈0.88 to ≈0.75 without treatment flags.</p>
-      <sub><code>Python</code> <code>scikit-learn</code> <code>SHAP</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Deatrax/PeerLoop">🔁 PeerLoop</a></h3>
-      <sub><b>Project lead</b> · Mobile · Full-stack</sub>
-      <p>Course-community help desk: answers from existing knowledge or routes to the right few people, then escalates.</p>
-      <sub><code>Expo</code> <code>Next.js</code> <code>PostgreSQL</code></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/tashobi02/Gale-Surface-Ops"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/card-gale-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/card-gale-light.svg" /><img src="assets/themes/adaptive/card-gale-dark.svg" alt="Gale Surface Ops. Offline Mars habitat ops system: plan a suit-safe EVA on real terrain and replay the 2024 solar storm." width="49%" /></picture></a>&nbsp;
+  <a href="https://github.com/tashobi02/Fera-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/card-fera-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/card-fera-light.svg" /><img src="assets/themes/adaptive/card-fera-dark.svg" alt="Fera AI. Bangla-first tool for coordinating missing-child cases. AI ranks matches, a human always decides." width="49%" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Deatrax/ProjectOdyssey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/card-odyssey-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/card-odyssey-light.svg" /><img src="assets/themes/adaptive/card-odyssey-dark.svg" alt="ProjectOdyssey. Travel companion with weekly Gemini itineraries, social trip planning and gamified check-ins." width="49%" /></picture></a>&nbsp;
+  <a href="https://github.com/Deatrax/HoneyMesh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/card-honeymesh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/card-honeymesh-light.svg" /><img src="assets/themes/adaptive/card-honeymesh-dark.svg" alt="HoneyMesh. Honeypot platform: decoys catch attackers, a rule engine scores threats, analysts get live alerts." width="49%" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Deatrax/ThyroAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/card-thyroai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/card-thyroai-light.svg" /><img src="assets/themes/adaptive/card-thyroai-dark.svg" alt="ThyroAI. How much of a thyroid classifier's accuracy is real biochemistry? Macro-F1 falls from ≈0.88 to ≈0.75 without treatment flags." width="49%" /></picture></a>&nbsp;
+  <a href="https://github.com/Deatrax/PeerLoop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/card-peerloop-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/card-peerloop-light.svg" /><img src="assets/themes/adaptive/card-peerloop-dark.svg" alt="PeerLoop. Course-community help desk: answers from existing knowledge or routes to the right few people, then escalates." width="49%" /></picture></a>
+</p>
 
-<sub>Gale Surface Ops and Fera AI are team projects hosted on a teammate's account (<a href="https://github.com/tashobi02">@tashobi02</a>).</sub>
+<p align="center"><sub>Gale Surface Ops and Fera AI are team projects hosted on a teammate's account (<a href="https://github.com/tashobi02">@tashobi02</a>). · <a href="#more-projects"><b>More projects ↓</b></a></sub></p>
 
+<a id="more-projects"></a>
 ## More projects
 
 <details>
@@ -79,10 +66,22 @@
 
 </details>
 
-## Github Trophies
-<p> 
+<a id="achievements"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/achievements-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/achievements-light.svg" /><img src="assets/themes/adaptive/achievements-dark.svg" alt="Hackathons and achievements: NASA Space Apps Challenge, Gale Surface Ops; Hack for Humanity Bangladesh, Fera AI; bdapps Agentic AI Hackathon, AgriSense AI; SciBlitz AI Challenge, MatriSense" width="100%" /></picture>
+</p>
+<p align="center"><sub><a href="https://github.com/tashobi02/Gale-Surface-Ops">Gale Surface Ops</a> · <a href="https://github.com/tashobi02/Fera-AI">Fera AI</a> · <a href="https://github.com/Deatrax/Anti-b2b-SaaS-Club_AgriSense">AgriSense AI</a> · <a href="https://github.com/Prince02031/MatriSense">MatriSense</a></sub></p>
+
+<a id="research"></a>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/research-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/research-light.svg" /><img src="assets/themes/adaptive/research-dark.svg" alt="Research: TherapyLM: classical ML vs LLMs for mental-health text (Completed); Systematic review: NLP & LLMs for mental-health analysis (In progress); ThyroAI: how much accuracy is real biochemistry? (Completed); Thesis: LLMs as judges in ambiguous conflicts (Proposal)" width="100%" /></picture>
+</p>
+<p align="center"><sub><a href="https://github.com/Deatrax/TherapyLM-Design-Project">TherapyLM</a> · <a href="https://github.com/Deatrax/ThyroAI">ThyroAI</a></sub></p>
+
+## GitHub Trophies
+<p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy-blush-xi.vercel.app/?username=deatrax&row=1&column=8&margin-w=15&margin-h=15&theme=dracula&no-frame=true" alt="Deatrax" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-blush-xi.vercel.app/?username=deatrax&row=1&column=8&margin-w=15&margin-h=15&theme=darkhub&no-bg=true&no-frame=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-blush-xi.vercel.app/?username=deatrax&row=1&column=8&margin-w=15&margin-h=15&theme=flat&no-bg=true&no-frame=true" /><img src="https://github-profile-trophy-blush-xi.vercel.app/?username=deatrax&row=1&column=8&margin-w=15&margin-h=15&theme=darkhub&no-bg=true&no-frame=true" alt="GitHub trophies" /></picture>
   </a>
 </p>
 
@@ -150,16 +149,13 @@
 
 ## GitHub Stats
 
-
-<p align="center" width="100%">
-  <img align="left" src="https://github-stats-extended.vercel.app/api/top-langs?username=deatrax&show_icons=true&layout=compact&hide_progress=true&theme=tokyonight" alt="deatrax" width="44%">
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=deatrax&layout=compact&hide_progress=true&langs_count=10&card_width=495&theme=github_dark&border_color=30363d" /><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=deatrax&layout=compact&hide_progress=true&langs_count=10&card_width=495&theme=default&border_color=d1d9e0" /><img src="https://github-stats-extended.vercel.app/api/top-langs?username=deatrax&layout=compact&hide_progress=true&langs_count=10&card_width=495&theme=github_dark&border_color=30363d" alt="Top languages" width="49%" /></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=deatrax&card_width=495&card_height=190&theme=github-dark-blue&border=30363d" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=deatrax&card_width=495&card_height=190&theme=default&border=d1d9e0" /><img src="https://github-readme-streak-stats.herokuapp.com/?user=deatrax&card_width=495&card_height=190&theme=github-dark-blue&border=30363d" alt="GitHub streak" width="49%" /></picture>
 </p>
-<p>
-  <a href="https://github.com/deatrax">
-    <img width="52%" src="https://github-readme-streak-stats.herokuapp.com/?user=deatrax&theme=tokyonight">
+
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-lake-five.vercel.app/graph?username=deatrax&hide_border=true&theme=github-compact" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph-lake-five.vercel.app/graph?username=deatrax&hide_border=true&theme=minimal" /><img src="https://github-readme-activity-graph-lake-five.vercel.app/graph?username=deatrax&hide_border=true&theme=github-compact" alt="Deatrax's GitHub activity graph" width="100%" /></picture>
   </a>
 </p>
-
-[![Deatrax's GitHub Activity Graph](https://github-readme-activity-graph-lake-five.vercel.app/graph?username=deatrax&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
