@@ -119,14 +119,16 @@ TROPHY = ('## GitHub Trophies\n<p align="center">\n  <a href="https://github.com
                    "https://github-profile-trophy-blush-xi.vercel.app/?username=deatrax&row=1&column=8&margin-w=15&margin-h=15&theme=flat&no-bg=true&no-frame=true",
                    "GitHub trophies") + "\n  </a>\n</p>\n")
 
-LANGS = "https://github-stats-extended.vercel.app/api/top-langs?username=deatrax&layout=compact&hide_progress=true&hide_border=true&card_width=400"
-STREAK = "https://github-readme-streak-stats.herokuapp.com/?user=deatrax&hide_border=true"
+# Both cards are 495x190 so they scale to the same height side by side.
+# top-langs compact + hide_progress height = 90 + round(n/2)*25 - 25 -> 10 langs = 190
+LANGS = "https://github-stats-extended.vercel.app/api/top-langs?username=deatrax&layout=compact&hide_progress=true&langs_count=10&card_width=495"
+STREAK = "https://github-readme-streak-stats.herokuapp.com/?user=deatrax&card_width=495&card_height=190"
 GRAPH = "https://github-readme-activity-graph-lake-five.vercel.app/graph?username=deatrax&hide_border=true"
 STATS = f'''## GitHub Stats
 
 <p align="center">
-  {themed(LANGS + "&theme=github_dark", LANGS + "&theme=default", "Top languages", 'height="180" ')}&nbsp;&nbsp;
-  {themed(STREAK + "&theme=github-dark-blue", STREAK + "&theme=default", "GitHub streak", 'height="180" ')}
+  {themed(LANGS + "&theme=github_dark&border_color=30363d", LANGS + "&theme=default&border_color=d1d9e0", "Top languages", 'width="49%" ')}&nbsp;
+  {themed(STREAK + "&theme=github-dark-blue&border=30363d", STREAK + "&theme=default&border=d1d9e0", "GitHub streak", 'width="49%" ')}
 </p>
 
 <p align="center">
