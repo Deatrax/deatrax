@@ -70,18 +70,6 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/achievements-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/achievements-light.svg" /><img src="assets/themes/adaptive/achievements-dark.svg" alt="Hackathons and achievements: NASA Space Apps Challenge, Gale Surface Ops; Hack for Humanity Bangladesh, Fera AI; bdapps Agentic AI Hackathon, AgriSense AI; SciBlitz AI Challenge, MatriSense" width="100%" /></picture>
 </p>
-<p align="center"><sub>[Gale Surface Ops](https://github.com/tashobi02/Gale-Surface-Ops) · [Fera AI](https://github.com/tashobi02/Fera-AI) · [AgriSense AI](https://github.com/Deatrax/Anti-b2b-SaaS-Club_AgriSense) · [MatriSense](https://github.com/Prince02031/MatriSense)</sub></p>
-
-<a id="research"></a>
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/research-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/research-light.svg" /><img src="assets/themes/adaptive/research-dark.svg" alt="Research: TherapyLM: classical ML vs LLMs for mental-health text (Completed); Systematic review: NLP & LLMs for mental-health analysis (In progress); ThyroAI: how much accuracy is real biochemistry? (Completed); Thesis: LLMs as judges in ambiguous conflicts (Proposal)" width="100%" /></picture>
-</p>
-<p align="center"><sub>[TherapyLM](https://github.com/Deatrax/TherapyLM-Design-Project) · [ThyroAI](https://github.com/Deatrax/ThyroAI)</sub></p>
-
-<a id="achievements"></a>
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/themes/adaptive/achievements-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/themes/adaptive/achievements-light.svg" /><img src="assets/themes/adaptive/achievements-dark.svg" alt="Hackathons and achievements: NASA Space Apps Challenge, Gale Surface Ops; Hack for Humanity Bangladesh, Fera AI; bdapps Agentic AI Hackathon, AgriSense AI; SciBlitz AI Challenge, MatriSense" width="100%" /></picture>
-</p>
 <p align="center"><sub><a href="https://github.com/tashobi02/Gale-Surface-Ops">Gale Surface Ops</a> · <a href="https://github.com/tashobi02/Fera-AI">Fera AI</a> · <a href="https://github.com/Deatrax/Anti-b2b-SaaS-Club_AgriSense">AgriSense AI</a> · <a href="https://github.com/Prince02031/MatriSense">MatriSense</a></sub></p>
 
 <a id="research"></a>

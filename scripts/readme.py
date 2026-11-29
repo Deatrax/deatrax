@@ -141,7 +141,9 @@ def main(theme):
     build(theme)
     path = os.path.join(ROOT, "README.md")
     src = open(path).read()
-    more = src[src.index("## More projects"):src.index("## Github Trophies") if "## Github Trophies" in src else src.index("## GitHub Trophies")]
+    start = src.index("## More projects")
+    end = src.index("</details>", start) + len("</details>")  # stop at the dropdown so reruns don't duplicate panels
+    more = src[start:end]
     tech = src[src.index("## Tech Proficiency"):src.index("## GitHub Stats")]
     out = top(theme) + more.rstrip() + "\n" + middle(theme) + TROPHY + "\n" + tech.rstrip() + "\n\n" + STATS
     open(path, "w").write(out)
