@@ -95,8 +95,9 @@ def top(theme):
 
 
 def middle(theme):
-    a = " · ".join(f"[{n}]({u})" for n, u in ACH_LINKS)
-    r = " · ".join(f"[{n}]({u})" for n, u in RESEARCH_LINKS)
+    # HTML, not Markdown: GitHub doesn't parse Markdown inside a <p>
+    a = " · ".join(f'<a href="{u}">{n}</a>' for n, u in ACH_LINKS)
+    r = " · ".join(f'<a href="{u}">{n}</a>' for n, u in RESEARCH_LINKS)
     return f'''
 <a id="achievements"></a>
 <p align="center">
